@@ -73,6 +73,8 @@ On first entry, `journal.txt` is created automatically in the same directory.
 
 ## Sample Usage
 
+![Sample Usage](Screenshots/image%20(1).png)
+
 ```text
 +========================================+
 |     PERSONAL JOURNAL MANAGER           |
